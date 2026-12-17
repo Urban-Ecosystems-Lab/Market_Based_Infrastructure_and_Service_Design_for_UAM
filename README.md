@@ -32,15 +32,19 @@ Use Python 3.12 and install the dependencies from the repository root.
 python -m pip install -r requirements.txt
 ```
 
-The planner expects the Northeast inputs under `Samples/US_Northeast/`. Supply these study files before running the model:
+The planner expects the Northeast inputs under `Samples/US_Northeast/`. Use the following paths relative to that directory.
 
-| Path relative to `Samples/US_Northeast/` | Input format |
+| Input file | Format |
 |---|---|
-| `raw_inputs/Drive_Network.xlsx` | Excel workbook with `Nodes` and `Arcs` sheets. Nodes have IDs, names, and coordinates. Arcs specify endpoints, travel times, and distances. |
-| `raw_inputs/Vertiports.csv` | CSV with `GEOID`, `place_name`, `latitude`, `longitude`, `NetworkNodeID`, and `SelectionType`. Node IDs must match the road network. |
-| `raw_inputs/Depots.csv` | CSV with `DepotID`, `Latitude`, and `Longitude`. |
-| `preprocessed/puma_income_distributions.csv` | CSV of weighted household income bins keyed by `Distribution_Key`. |
-| `scenarios/cost_mid__battery_1x__profit_zero/preprocessed/uam_leg_inputs.xlsx` | Excel workbook with a `UAM_Legs` sheet. Each row describes an origin–destination pair, demand by commute mode, itinerary inputs, and income-distribution keys. |
+| `Drive_Network.xlsx` | Excel workbook with `Nodes` and `Arcs` sheets. Nodes have IDs, names, and coordinates. Arcs specify endpoints, travel times, and distances. |
+| `Vertiports.csv` | CSV with `GEOID`, `place_name`, `latitude`, `longitude`, `NetworkNodeID`, and `SelectionType`. Node IDs must match the road network. |
+| `Depots.csv` | CSV with `DepotID`, `Latitude`, and `Longitude`. |
+| `puma_income_distributions.csv` | CSV of weighted household income bins keyed by `Distribution_Key`. |
+| `uam_leg_inputs.xlsx` | Excel workbook with a `UAM_Legs` sheet. Each row describes an origin–destination pair, demand by commute mode, itinerary inputs, and income-distribution keys. |
+
+- Put the network, vertiport, and depot files in `raw_inputs/`.
+- Put the income distributions in `preprocessed/`.
+- Put the UAM leg workbook in `scenarios/cost_mid__battery_1x__profit_zero/preprocessed/`.
 
 The study datasets are supplied separately. With the raw demand and network files in place, `UAM_Input_Generation.py` builds the baseline leg workbook. `Income_Generation.py` builds the income distributions from the Census microdata and geographic inputs. Scenario and flight-candidate assumptions live in `Samples/US_Northeast/input_generation_config.json` and `candidate_generation_config.json`.
 
