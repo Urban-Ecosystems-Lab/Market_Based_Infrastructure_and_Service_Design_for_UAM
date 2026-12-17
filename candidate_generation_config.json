@@ -1,0 +1,11 @@
+{
+    "direct_od_mode": true,
+    "uam_capacity": 4,
+    "target_cluster_size": 20,
+    "max_time_clusters_per_request": 3,
+    "bid_sampling_exponent": 1.0,
+    "random_seed": 42,
+    "auction": {
+        "price_increase_rate": 0.1
+    }
+}

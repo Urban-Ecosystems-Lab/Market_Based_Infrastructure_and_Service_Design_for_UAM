@@ -1,0 +1,9 @@
+# Runtime dependencies for the single-day UAM workflow.
+numpy>=1.26
+pandas>=2.2
+openpyxl>=3.1
+networkx>=3.3
+pyshp>=2.3
+matplotlib>=3.8
+folium>=0.17
+contextily>=1.7

@@ -1,0 +1,99 @@
+{
+  "uam_air_leg": {
+    "cruise_speed_mph": 200.0,
+    "fixed_terminal_time_minutes": 0.0
+  },
+  "uam_vehicle": {
+    "battery_capacity_kwh": 160.0,
+    "passenger_capacity": 4,
+    "takeoff_battery_kwh": 3.63,
+    "landing_battery_kwh": 6.66,
+    "hover_battery_kwh": 3,
+    "flight_battery_kwh_per_mile": 1.25,
+    "battery_reserve_fraction": 0.20
+  },
+  "destination_uber_access": {
+    "use_nearest_destination_vertiport": true
+  },
+  "origin_vertiport_access": {
+    "maximum_drive_time_minutes": 600.0
+  },
+  "scenario_dimensions": {
+    "cost_levels": ["low", "mid", "high"],
+    "battery_capacity_levels_kwh": {
+      "1x": 160.0,
+      "2x": 320.0,
+      "3x": 480.0
+    },
+    "profit_margins": {
+      "zero": 0.0,
+      "twenty_five_percent": 0.25
+    }
+  },
+  "runtime_parameters": {
+    "income_assignment": {
+      "random_seed": 42
+    },
+    "current_drive_cost": {
+      "fuel_price_per_gallon": 4.14,
+      "vehicle_miles_per_gallon": 31.0,
+      "maintenance_cost_per_mile": 0.05,
+      "parking_cost": 13.0,
+      "toll_cost": 0.0,
+      "carpool_cost_share": 0.5
+    },
+    "uam_operating_costs": {
+      "selected_cost_level": "mid",
+      "per_flight_cost_levels": {
+        "low": {
+          "landing_fees": 75.0,
+          "battery_replacement": 5.28,
+          "maintenance": 1.73,
+          "miscellaneous": 10.0
+        },
+        "mid": {
+          "landing_fees": 100.0,
+          "battery_replacement": 7.04,
+          "maintenance": 5.25,
+          "miscellaneous": 30.0
+        },
+        "high": {
+          "landing_fees": 125.0,
+          "battery_replacement": 8.8,
+          "maintenance": 8.75,
+          "miscellaneous": 50.0
+        }
+      },
+      "support_staff_cost_per_flight": 13,
+      "pilot_cost_per_hour": 49.84,
+      "energy_cost_per_kwh": 0.23
+    },
+    "willingness_to_pay": {
+      "annual_work_hours": 2080.0,
+      "commute_vot_fraction": 0.5
+    },
+    "request_filters": {
+      "minimum_time_saving_minutes_to_retain": 5.0,
+      "retain_only_if_uam_cost_is_at_most_wtp": true
+    },
+    "request_generation": {
+      "income_assignment_method": "largest_remainder_quota",
+      "top_income_bin_upper_bound": 1500000.0,
+      "time_windows": {
+        "random_seed": 43,
+        "departure_start_hour": 7.0,
+        "departure_end_hour": 9.0,
+        "departure_window_min_minutes": 5,
+        "departure_window_max_minutes": 20,
+        "arrival_slack_min_minutes": 5,
+        "arrival_slack_max_minutes": 10,
+        "service_time_seconds": 20
+      },
+      "uber_cost": {
+        "initial_fee": 6.1,
+        "cost_per_minute": 0.3,
+        "cost_per_mile": 2.0
+      }
+    }
+  }
+}
