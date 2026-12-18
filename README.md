@@ -57,8 +57,35 @@ python Run_UAM_Planning.py --full-dataset --run-all-rounds --output outputs/full
 
 The full command uses 15 outer rounds, at most 10 auctions per candidate network, and a 4× morning usage multiplier for facility revenue. Use a new output directory for each run. The output includes `summary.json` for the retained network and `trace.jsonl` for the full search. Resume an interrupted run with the same settings, `--resume <previous-output>`, and a new `--output` path.
 
-## Source files
+## Repository structure
+
+```text
+Market_Based_Infrastructure_and_Service_Design_for_UAM/
+├── Run_UAM_Planning.py
+├── Auction.py
+├── Candidate_Generation.py
+├── Models.py
+├── Income_Generation.py
+├── UAM_Input_Generation.py
+├── Request_Generation.py
+├── Scenario_Configuration.py
+├── candidate_generation_config.json
+├── Samples/
+│   └── US_Northeast/
+│       └── input_generation_config.json
+├── docs/
+│   └── images/
+│       └── northeast-uam-network.png
+├── requirements.txt
+└── README.md
+```
+
+### Main scripts
 
 - `Run_UAM_Planning.py` contains the network search, facility pricing, and run commands.
 - `Auction.py`, `Candidate_Generation.py`, and `Models.py` define the auction, feasible flight bundles, and their data structures.
 - `Income_Generation.py`, `UAM_Input_Generation.py`, `Request_Generation.py`, and `Scenario_Configuration.py` prepare and configure the study inputs.
+
+## Contact
+
+For questions about the UAM framework, study inputs, or running the model, email [Danial Chekani](mailto:danialchekani@arizona.edu) at the [Urban Ecosystems Lab](https://github.com/Urban-Ecosystems-Lab).
