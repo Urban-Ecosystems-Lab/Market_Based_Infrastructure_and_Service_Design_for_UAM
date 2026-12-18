@@ -88,4 +88,4 @@ Market_Based_Infrastructure_and_Service_Design_for_UAM/
 
 ## Contact
 
-For questions about the UAM framework, study inputs, or running the model, email [Danial Chekani](mailto:danialchekani@arizona.edu) at the [Urban Ecosystems Lab](https://github.com/Urban-Ecosystems-Lab).
+For questions or feedback regarding the simulation framework, contact [shamshiripour@arizona.edu](mailto:shamshiripour@arizona.edu) or [danialchekani@arizona.edu](mailto:danialchekani@arizona.edu).
